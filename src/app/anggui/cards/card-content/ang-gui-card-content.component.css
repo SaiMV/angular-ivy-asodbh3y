@@ -1,0 +1,10 @@
+.angui-card-content {
+  font-weight: 500;
+  color: #333;
+  font-family: roboto;
+  font-size: 16px;
+  letter-spacing: 1px;
+  line-height: 16px;
+  padding: 16px 10px;
+  width: 100%;
+}

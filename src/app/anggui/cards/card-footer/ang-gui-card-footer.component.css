@@ -1,0 +1,11 @@
+.angui-card-footer {
+  font-weight: 500;
+  color: #333;
+  font-family: roboto;
+  font-size: 16px;
+  letter-spacing: 1px;
+  line-height: 16px;
+  display: flex;
+  flex-direction: row;
+  align-self: flex-end;
+}

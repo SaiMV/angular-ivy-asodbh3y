@@ -1,0 +1,22 @@
+<ul [ngClass]="getContainerClassName(pageNavBottom)">
+  <li
+    class="tab-options"
+    *ngFor="let tab of tabs; let i = index"
+    (click)="selectTab(tab)"
+    [class.active]="tab.active"
+  >
+    <a href="#">{{ tab.title }}</a>
+  </li>
+</ul>
+<ng-content></ng-content>
+<!-- *ngIf="pageNavBottom" -->
+<!-- <div [ngClass]="getContainerClassName(pageNavBottom)">
+  <div
+    [ngClass]="getClassName(i)"
+    [class.active]="tab.active"
+    (click)="selectTab(tab)"
+    *ngFor="let tab of tabs; let i = index"
+  >
+    {{ tab.title }}
+  </div>
+</div> -->
